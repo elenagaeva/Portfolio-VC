@@ -1841,12 +1841,7 @@
   }
 }
 
-@media (max-width: 767px) {
-  .hero__photo-frame {
-    max-width: 240px;
-  }
-}
-      .hero__layout {
+.hero__layout {
   display: grid;
   grid-template-columns: minmax(0, 1.05fr) minmax(320px, 0.95fr);
   gap: clamp(36px, 6vw, 88px);
@@ -1902,24 +1897,25 @@
   margin-top: 34px;
 }
 
-      .hero__visual {
-        order: -1;
-        margin-bottom: 1.5rem;
-      }
+@media (max-width: 860px) {
+  .hero__visual {
+    order: -1;
+    margin-bottom: 1.5rem;
+  }
 
-      .hero__photo-frame {
-        max-width: 480px;
-        margin: 0 auto;
-      }
+  .hero__photo-frame {
+    max-width: 480px;
+    margin: 0 auto;
+  }
 
-      .services .grid {
-        grid-template-columns: repeat(2, 1fr);
-      }
+  .services .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
 
-      .process__steps {
-        grid-template-columns: repeat(2, 1fr);
-      }
-    }
+  .process__steps {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
 
     @media (max-width: 767px) {
       .hero__photo-frame {
@@ -2923,7 +2919,7 @@
               <span>Бот автоматизирует первичные консультации, снижает нагрузку на администратора и помогает клиентам быстрее получить нужную информацию.</span>
             </div>
             <div class="project-card__footer">
-              <span class="project-card__tech">ManyChat, Telegram Bot API, JavaScript./span>
+              <span class="project-card__tech">ManyChat, Telegram Bot API, JavaScript</span>
               <a href="#" class="btn btn--ghost btn--small">Посмотреть проект</a>
             </div>
           </article>
